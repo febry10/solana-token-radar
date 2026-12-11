@@ -1,0 +1,1 @@
+{"description":"Autonomous agent scoring newly launched and pre-token Solana protocols: size-curve value model + validated logistic launch odds, evidence-first.","engines":{"node":">=22"},"license":"MIT","name":"solana-token-radar","scripts":{"demo":"node src/cli.ts","test":"node --test test/model.test.ts"},"type":"module","version":"0.1.0"}
